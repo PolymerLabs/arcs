@@ -12,7 +12,7 @@
 package arcs.core.host
 
 /**
- * An [ArcHostException] represents an error that occured during the operation of one of the
+ * An [ArcHostException] represents an error that occurred during the operation of one of the
  * methods on [ArcHost]. Because [ArcHost] implementations can be distributed across process or
  * even device boundaries, this class must represent a serialization of the true platform
  * dependent exception.
